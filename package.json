@@ -1,0 +1,43 @@
+{
+  "name": "wa_technology_test",
+  "version": "1.0.0",
+  "description": "A simple api banner for wa_technology",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/index.ts",
+    "dev": "node src/index.ts",
+    "build": "node src/index.ts",
+    "lint": "eslint src/**/*.ts",
+    "test": "jest",
+    "precommit": "lefthook run pre-commit"
+  },
+  "dependencies": {
+    "@fastify/bearer-auth": "10.1.*",
+    "@fastify/caching": "9.0.*",
+    "@fastify/circuit-breaker": "4.0.*",
+    "@fastify/cors": "11.3.*",
+    "@fastify/mongodb": "10.0.*",
+    "@fastify/swagger": "9.8.*",
+    "@fastify/swagger-ui": "6.1.*",
+    "fastify": "5.11.*",
+    "ioredis": "5.11.*",
+    "migrate-mongo": "^14.0.7"
+  },
+  "devDependencies": {
+    "eslint": "~10.8.0",
+    "jest": "^30.4.2",
+    "lefthook": "~2.1.10",
+    "prettier": "~3.2.5",
+    "ts-node": "10.9.*",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [],
+  "author": "Marmureanu Andrei",
+  "contributors": [
+    {
+      "name": "wa_technology"
+    }
+  ],
+  "license": "ISC",
+  "type": "commonjs"
+}
